@@ -55,7 +55,7 @@ export default function Step2ProfilePhoto() {
     e.preventDefault();
 
     if (!preview) {
-      setError('Please upload a profile photo');
+      setError('Please upload a yourprofile photo');
       return;
     }
 
@@ -71,7 +71,7 @@ export default function Step2ProfilePhoto() {
   return (
     <div className="step-container" data-testid="step2-page">
       <div className="step-header">
-        <h1 className="step-title" data-testid="step2-title">Profile Photo</h1>
+        <h1 className="step-title" data-testid="step2-profile-title">Profile Photo</h1>
         <p className="step-subtitle">Upload a professional photo for your profile</p>
       </div>
 
